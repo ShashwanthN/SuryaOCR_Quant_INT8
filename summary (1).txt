@@ -1,0 +1,67 @@
+======================================================================
+BENCHMARK SUMMARY
+======================================================================
+
+Image: WiredSimple.JPG
+  Lines detected  : baseline=60 | quantized=60
+  Baseline        : avg=70.63s  min=70.63s  max=70.63s
+  Quantized       : avg=38.68s  min=38.68s  max=38.68s
+  Speedup         : 1.83x
+  Text similarity : 98.34%
+  Differing lines : 6
+  Diffs (first 5):
+    Line 11:
+      BASE : PC
+      QUANT: P.C.
+    Line 14:
+      BASE : |TUBE, PLASTIC, GUIDE, PROJ 451
+      QUANT: ITUBE, PLASTIC, GUIDE, PROJ 451
+    Line 23:
+      BASE : PC
+      QUANT: PC.
+    Line 40:
+      BASE : PC
+      QUANT: PC.
+    Line 54:
+      BASE : LIEM
+      QUANT: LITEM
+
+Image: WiredSimple2.JPG
+  Lines detected  : baseline=78 | quantized=78
+  Baseline        : avg=50.41s  min=50.41s  max=50.41s
+  Quantized       : avg=26.76s  min=26.76s  max=26.76s
+  Speedup         : 1.88x
+  Text similarity : 100.00%
+  Differing lines : 0
+
+Image: WirelessSimple.png
+  Lines detected  : baseline=57 | quantized=57
+  Baseline        : avg=92.85s  min=92.85s  max=92.85s
+  Quantized       : avg=66.14s  min=66.14s  max=66.14s
+  Speedup         : 1.40x
+  Text similarity : 99.04%
+  Differing lines : 1
+  Diffs (first 5):
+    Line 57:
+      BASE : DIMENCIONE METRI
+      QUANT: DIMENCIONO METRI
+
+Image: WirelessSimple2.png
+  Lines detected  : baseline=76 | quantized=76
+  Baseline        : avg=52.43s  min=52.43s  max=52.43s
+  Quantized       : avg=25.93s  min=25.93s  max=25.93s
+  Speedup         : 2.02x
+  Text similarity : 90.63%
+  Differing lines : 3
+  Diffs (first 5):
+    Line 67:
+      BASE : Assembly
+      QUANT: <b>Assembly</b>
+    Line 68:
+      BASE : Assembly
+      QUANT: <b>Assembly</b>
+    Line 70:
+      BASE : Assembly
+      QUANT: <b>Assembly</b>
+
+======================================================================
